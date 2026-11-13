@@ -1,0 +1,2 @@
+Line 1: Resource acquired in constructor.
+Line 2: Released automatically at '}' scope exit.
